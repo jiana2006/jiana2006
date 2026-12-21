@@ -2,10 +2,7 @@
 
 # 🌸 钾钠zyy 🌸
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=ZCOOL+KuaiLe&size=22&duration=2800&pause=1200&color=ffc2d9&center=true&vCenter=true&width=520&lines=%E6%AC%A2%E8%BF%8E%E5%85%89%E4%B8%B4%E6%88%91%E7%9A%84%E5%B0%8F%E4%B8%BB%E9%A1%B5%20%E2%99%A1;%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BC%80%E5%BF%83%E5%BF%83%20%E2%9C%BF;%E5%96%B5%EF%BD%9E%20%E9%9A%8F%E4%BE%BF%E7%9C%8B%E7%9C%8B%E5%90%A7" />
-  <img src="https://readme-typing-svg.demolab.com?font=ZCOOL+KuaiLe&size=22&duration=2800&pause=1200&color=ff7ba9&center=true&vCenter=true&width=520&lines=%E6%AC%A2%E8%BF%8E%E5%85%89%E4%B8%B4%E6%88%91%E7%9A%84%E5%B0%8F%E4%B8%BB%E9%A1%B5%20%E2%99%A1;%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BC%80%E5%BF%83%E5%BF%83%20%E2%9C%BF;%E5%96%B5%EF%BD%9E%20%E9%9A%8F%E4%BE%BF%E7%9C%8B%E7%9C%8B%E5%90%A7" />
-</picture>
+<p>欢迎光临我的小主页 ♡</p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-jiana2006-ffb6c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jiana2006)
 [![GreasyFork](https://img.shields.io/badge/GreasyFork-脚本-ffc0cb?style=for-the-badge)](https://greasyfork.org/zh-CN/scripts?q=DeepSeek)
